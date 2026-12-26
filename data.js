@@ -370,8 +370,8 @@ window.SITE_DATA = {
       name: "nyapiu.github.io",
       icon: "fa-feather",
       lang: "HTML",
-      stars: 0, forks: 0, size: "1.15 MiB", commits: 343,
-      updated: "2026-12-26T02:24:05Z",
+      stars: 0, forks: 0, size: "1.15 MiB", commits: 344,
+      updated: "2026-12-26T10:14:52Z",
       url: "https://github.com/nyapiu/nyapiu.github.io",
       desc: { en: "Source of this site: nyapiu.github.io.", ru: "Исходники этого сайта: nyapiu.github.io." }
     },
